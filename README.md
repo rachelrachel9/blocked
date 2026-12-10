@@ -2,7 +2,7 @@
 
 Turn any photo into chunky pixel blocks, right in your browser.
 
-**[Try it live →](https://USERNAME.github.io/REPO/](https://rachelrachel9.github.io/blocked/)**
+**[Try it live →](https://rachelrachel9.github.io/blocked/)**
 
 ![Dragging the before/after divider and changing the pixel size](screenshots/demo.gif)
 
